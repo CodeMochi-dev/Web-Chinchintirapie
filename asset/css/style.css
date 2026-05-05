@@ -1,17 +1,18 @@
 :root {
-    /* Colors */
-    --primary: #862316;
-    --primary-container: #A63A2B;
+    /* Colors - Inspired by the vibrant carnival posters */
+    --primary: #D62828;          /* Vibrant Red */
+    --primary-container: #B91C1C;
     --on-primary: #ffffff;
-    --secondary: #815600;
-    --secondary-container: #ffbd58;
-    --tertiary: #004e59;
-    --accent: #C58B2A;
-    --background: #F5F0E8;
-    --surface: #FFF9F3;
-    --on-surface: #111111;
-    --on-surface-variant: #57423e;
-    --border-color: #D8CEC2;
+    --secondary: #F9C74F;        /* Festive Yellow */
+    --secondary-container: #E9C46A;
+    --tertiary: #7209B7;         /* Deep Purple */
+    --accent: #F9C74F;           /* Accent Yellow */
+    --success: #43AA8B;          /* Carnival Green */
+    --background: #FFFDF5;       /* Warm Off-White */
+    --surface: #ffffff;
+    --on-surface: #1A1A1A;
+    --on-surface-variant: #4B4B4B;
+    --border-color: #E9E4D4;
     
     /* Fonts */
     --font-display: 'Newsreader', serif;
@@ -31,6 +32,10 @@ h1, h2, h3, h4, .font-display {
 
 .text-accent { color: var(--accent); }
 .bg-accent { background-color: var(--accent); }
+.text-tertiary { color: var(--tertiary); }
+.bg-tertiary { background-color: var(--tertiary); }
+.text-success { color: var(--success); }
+.bg-success { background-color: var(--success); }
 .text-primary-container { color: var(--primary-container); }
 .bg-primary-container { background-color: var(--primary-container); }
 
@@ -149,5 +154,13 @@ h1, h2, h3, h4, .font-display {
 }
 
 .workshop-card:hover {
-    border-color: var(--primary-container);
+    border-color: var(--primary);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.badge-carnival {
+    background-color: rgba(249, 199, 79, 0.2);
+    color: var(--on-surface);
+    border: 1px solid var(--secondary);
 }
